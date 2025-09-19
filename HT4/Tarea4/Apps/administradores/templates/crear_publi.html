@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<h2>Agregar Publicación.</h2>
+<form method="POST">
+    Titulo {{ form.titulo }}
+        <h2>    </h2>
+    Fecha {{ form.fecha }}
+            <h2>    </h2>
+    Contenido {{ form.contenido }}
+            <h2>    </h2>
+    Escritor {{ form.escritor }}
+            <h2>    </h2>
+    Autorizador {{ form.autorizado }}
+            <h2>    </h2>
+    {% csrf_token %}
+    <button type="submit" class="btn btn-primary">Guardar</button>
+{% endblock %}

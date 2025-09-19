@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<h2>Agregar Autorizador.</h2>
+<form method="POST">
+    Nombre {{ form.nombre }}
+        <h2>    </h2>
+    Apellido {{ form.apellido }}
+            <h2>    </h2>
+    Rol {{ form.rol }}
+            <h2>    </h2>
+    Ciudad {{ form.ciudad }}
+            <h2>    </h2>
+    {% csrf_token %}
+    <button type="submit" class="btn btn-primary">Guardar</button>
+{% endblock %}
